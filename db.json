@@ -1,0 +1,215 @@
+{
+  "settings": {
+    "aboutTitle": "A Legacy of Honor & Valor",
+    "aboutIntro": "For generations, the Rajput family has stood as a beacon of rich heritage, noble values, and cultural excellence in Rajasthan. From historical roots of chivalry to modern achievements in social advocate groups, technologies, and art, we carry our ancestors' virtues with pride.",
+    "aboutHistory": "Our lineage traces back to the royal clans of Mewar, known for their unwavering courage, artistic patronage, and deep love for the motherland. Today, we preserve this history by maintaining family historical havelis, supporting local artisans, and building paths for the generations to come.",
+    "bannerTitle": "The Rajput Family",
+    "bannerSubtitle": "\"Honoring our timeless legacy, embracing a brilliant future.\"",
+    "groupPhoto": "https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=1200&auto=format&fit=crop",
+    "contactPhone1": "+91 98765 43210",
+    "contactPhone2": "+91 (294) 242 6789",
+    "contactEmail1": "info@rajputfamily.com",
+    "contactEmail2": "admin@rajputfamily.com",
+    "residenceAddress": "Rajput Heritage Haveli, City Palace Road, Udaipur, Rajasthan - 313001, India",
+    "googleMapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3628.79093836791!2d73.68112007604584!3d24.575727978116568!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3967e564d6dbdb3d%3A0xe54d90f23b7ff496!2sThe%20City%20Palace!5e0!3m2!1sen!2sin!4v1718610000000!5m2!1sen!2sin",
+    "facebookLink": "https://facebook.com",
+    "twitterLink": "https://twitter.com",
+    "instagramLink": "https://instagram.com",
+    "galleryPassword": "rajputgallery123",
+    "enableGalleryProtection": false,
+    "visitorCount": 1547
+  },
+  "members": [
+    {
+      "id": "m1",
+      "name": "Maharaja Ranveer Singh",
+      "role": "Patriarch & Military Veteran",
+      "relationship": "Grandparent",
+      "bio": "A visionary leader and retired military veteran. He is the custodian of the Rajput family heritage, values, and traditions.",
+      "photo": "https://images.unsplash.com/photo-1566492031773-4f4e44671857?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": "m2",
+      "name": "Maharani Devika Devi",
+      "role": "Matriarch & Charity Leader",
+      "relationship": "Grandparent",
+      "bio": "The warm-hearted pillar of the family. She coordinates family events, keeps ancient culinary secrets, and leads local charity trusts.",
+      "photo": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": "m3",
+      "name": "Kunwar Vikram Singh",
+      "role": "Managing Director of Hospitality",
+      "relationship": "Parent",
+      "bio": "Eldest son of Ranveer and Devika. He oversees the family's heritage hospitality projects, agro-ventures, and historical preservation efforts.",
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": "m4",
+      "name": "Kunwarani Gayatri Devi",
+      "role": "Social Advocate & Educator",
+      "relationship": "Parent",
+      "bio": "Wife of Vikram Singh. She runs educational institutions for underprivileged children and promotes traditional Rajasthani textiles.",
+      "photo": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": "m5",
+      "name": "Rajkumari Aaradhya Rajput",
+      "role": "Digital Artist & Designer",
+      "relationship": "Child",
+      "bio": "Daughter of Vikram and Gayatri. Currently pursuing her Masters in Fine Arts. She blends traditional art styles with modern digital illustration.",
+      "photo": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": "m6",
+      "name": "Rajveer Singh Rajput",
+      "role": "Software Architect",
+      "relationship": "Child",
+      "bio": "Son of Vikram and Gayatri. Tech enthusiast, open-source contributor, and web developer. He built this digital home for the Rajput family.",
+      "photo": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=400&auto=format&fit=crop"
+    }
+  ],
+  "albums": [
+    {
+      "id": "all",
+      "name": "All Photos",
+      "description": "Browse all memories",
+      "isProtected": false
+    },
+    {
+      "id": "heritage",
+      "name": "Heritage",
+      "description": "Ancestral haveli and landmarks",
+      "isProtected": false
+    },
+    {
+      "id": "celebrations",
+      "name": "Celebrations",
+      "description": "Diwali, birthdays, and festivals",
+      "isProtected": false
+    },
+    {
+      "id": "family_life",
+      "name": "Family Life",
+      "description": "Candid tea times and daily dinners",
+      "isProtected": false
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "description": "Family excursions and desert camps",
+      "isProtected": false
+    },
+    {
+      "id": "private",
+      "name": "Royal Archive",
+      "description": "Confidential historical documents",
+      "isProtected": true
+    }
+  ],
+  "photos": [
+    {
+      "id": "p1",
+      "title": "Rajput Palace Heritage",
+      "description": "Our ancestral estate glowing in the warm gold light of sunset.",
+      "category": "heritage",
+      "imageUrl": "https://images.unsplash.com/photo-1598977123418-45f04b614133?q=80&w=800&auto=format&fit=crop",
+      "date": "2025-10-12"
+    },
+    {
+      "id": "p2",
+      "title": "Diwali Celebrations 2025",
+      "description": "The courtyard illuminated with thousands of traditional oil lamps.",
+      "category": "celebrations",
+      "imageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=800&auto=format&fit=crop",
+      "date": "2025-11-01"
+    },
+    {
+      "id": "p3",
+      "title": "The Grand Archway",
+      "description": "A close-up view of the hand-carved stone archways greeting guests.",
+      "category": "heritage",
+      "imageUrl": "https://images.unsplash.com/photo-1585135497273-1a86b09fe70e?q=80&w=800&auto=format&fit=crop",
+      "date": "2026-01-15"
+    },
+    {
+      "id": "p4",
+      "title": "Annual Family Reunion",
+      "description": "Gathered at the central gardens for our yearly summer lunch.",
+      "category": "family_life",
+      "imageUrl": "https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=800&auto=format&fit=crop",
+      "date": "2025-06-20"
+    },
+    {
+      "id": "p5",
+      "title": "Traditional Morning Tea",
+      "description": "Sharing laughter over cups of spiced masala chai in the veranda.",
+      "category": "family_life",
+      "imageUrl": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?q=80&w=800&auto=format&fit=crop",
+      "date": "2026-03-05"
+    },
+    {
+      "id": "p6",
+      "title": "Desert Sunset Exploration",
+      "description": "Capturing the golden sand dunes shifting under the setting sun.",
+      "category": "travel",
+      "imageUrl": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?q=80&w=800&auto=format&fit=crop",
+      "date": "2026-02-18"
+    },
+    {
+      "id": "p7",
+      "title": "Ancestral Scroll Collection",
+      "description": "Mewar lineage transcripts preserved from the 18th century.",
+      "category": "private",
+      "imageUrl": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?q=80&w=800&auto=format&fit=crop",
+      "date": "2025-04-10"
+    }
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "title": "Maharaja Ranveer Singh's Birthday",
+      "date": "2026-07-12",
+      "category": "birthday",
+      "description": "Pranam! Celebrating the golden jubilee of our patriarch with a traditional family gathering and lunch."
+    },
+    {
+      "id": "e2",
+      "title": "Vikram & Gayatri's Marriage Anniversary",
+      "date": "2026-08-25",
+      "category": "anniversary",
+      "description": "Commemorating 30 years of companionship, wisdom, and leadership at our heritage lawn."
+    },
+    {
+      "id": "e3",
+      "title": "Annual Heritage Foundation Day",
+      "date": "2026-10-18",
+      "category": "function",
+      "description": "Traditional haveli illumination ceremony followed by cultural Rajasthani folk dances and music."
+    }
+  ],
+  "tree": {
+    "spouses": {
+      "m1": "m2",
+      "m2": "m1",
+      "m3": "m4",
+      "m4": "m3"
+    },
+    "children": {
+      "m1": [
+        "m3"
+      ],
+      "m2": [
+        "m3"
+      ],
+      "m3": [
+        "m5",
+        "m6"
+      ],
+      "m4": [
+        "m5",
+        "m6"
+      ]
+    }
+  }
+}
